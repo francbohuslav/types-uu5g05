@@ -712,6 +712,18 @@ declare module "uu5g05-elements" {
     }
 
     namespace UUGds {
+      type Shape =
+        | "background"
+        | "cell-alt"
+        | "cell"
+        | "formElement"
+        | "ground"
+        | "image"
+        | "interactiveElement"
+        | "interactiveItem"
+        | "line"
+        | "overlay"
+        | "text";
       // Definition https://cdn.plus4u.net/uu-gds-svgg01/1.0.0/assets/stencil-map.json
       // Showcase https://uuapp.plus4u.net/uu-bookkit-maing01/2289b0b5308d43f89a7f34fefc5cefcb/book/page?code=47270913
       type GdsIcon =

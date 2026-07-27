@@ -439,10 +439,10 @@ declare module "uu5g05" {
           | "errorNoData"
           | "error"
           | "itemPending";
-        data: {
+        data: Array<{
           data: T;
           handlerMap: any;
-        }[];
+        }> | null;
         handlerMap: any;
         newData: T[];
         pendingData: any;

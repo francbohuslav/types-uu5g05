@@ -128,7 +128,7 @@ declare module "uu5tilesg02" {
         sorterList: TSorterItem[];
       }
 
-      interface TPresetDefinition {
+      interface TPresetDefinition<CustomData = any> {
         value: string;
         label: UU5.TLsi | React.ReactNode;
         editable: boolean;
@@ -137,6 +137,7 @@ declare module "uu5tilesg02" {
         sorterList: TSorterItem[];
         serieList: TSerieDefinition[];
         view?: string;
+        customData?: CustomData
       }
 
       interface TFilterItem {
