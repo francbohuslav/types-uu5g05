@@ -51,6 +51,17 @@ declare module "uu_plus4u5g02-elements" {
 
       interface ContentContainerChildrenParams extends IdentificationBlockChildrenParams {
         nestingLevel: UU5.TNestingLevel;
+        padding: { left: number; right: number; top: number; bottom: number };
+        style: {
+          paddingTop: string;
+          paddingBottom: string;
+          paddingLeft: string;
+          paddingRight: string;
+        };
+        displayType: any;
+        refreshKey: any;
+        actionList: any;
+        tabCode: string | undefined;
       }
     }
   }

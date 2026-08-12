@@ -28,6 +28,7 @@ declare module "uu5tilesg02-elements" {
       onLoad: (opts: { count: number; indexFrom: number }) => void;
       cellHoverExtent?: any;
       cellActiveExtent?: any;
+      padding?: number | string | { left?: number; right?: number };
     }>
   > & {
     HeaderCell: UU5.TComponent<
