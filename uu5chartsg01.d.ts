@@ -7,6 +7,15 @@ declare module "uu5chartsg01" {
 
   function useLegend(): UU5Charts.Legend.UseLegendResult;
 
+  const Color: {
+    getColor(
+      colorScheme?: string,
+      color?: string,
+      colorList?: string[],
+      background?: string,
+    ): string;
+  };
+
   global {
     namespace UU5Charts {
       namespace XyChart {
