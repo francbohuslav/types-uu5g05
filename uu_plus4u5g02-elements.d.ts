@@ -1,14 +1,12 @@
 declare module "uu_plus4u5g02-elements" {
   const ContentContainer: UU5.TComponent<
-    UU5.TDefaultProps<Plus4U5ElementsTypes.ContentContainerProps> & {
-      children: (opt: Plus4U5ElementsTypes.ContentContainerChildrenParams) => React.ReactNode;
-    }
+    UU5.TDefaultProps<Plus4U5ElementsTypes.ContentContainerProps>,
+    React.ReactNode | ((opt: Plus4U5ElementsTypes.ContentContainerChildrenParams) => React.ReactNode)
   >;
 
   const IdentificationBlock: UU5.TComponent<
-    UU5.TDefaultProps<Plus4U5ElementsTypes.IdentificationBlockProps> & {
-      children: (opt: Plus4U5ElementsTypes.IdentificationBlockChildrenParams) => React.ReactNode;
-    }
+    UU5.TDefaultProps<Plus4U5ElementsTypes.IdentificationBlockProps>,
+    React.ReactNode | ((opt: Plus4U5ElementsTypes.IdentificationBlockChildrenParams) => React.ReactNode)
   >;
 
   const Unauthenticated: UU5.TComponent<UU5.TDefaultProps<{}>>;
@@ -47,6 +45,9 @@ declare module "uu_plus4u5g02-elements" {
         icon?: UUGds.GdsIcon;
         onClose?: (event: Event) => void;
         getCopyOptions?: () => any;
+        height?: number | string;
+        minHeight?: number | string;
+        maxHeight?: number | string;
       }
 
       interface ContentContainerChildrenParams extends IdentificationBlockChildrenParams {
@@ -62,6 +63,9 @@ declare module "uu_plus4u5g02-elements" {
         refreshKey: any;
         actionList: any;
         tabCode: string | undefined;
+        detailTarget?: string | ((...args: any[]) => any);
+        detailOpen?: boolean;
+        closeDetail?: () => void;
       }
     }
   }
